@@ -69,8 +69,8 @@ modules:
           - export LD_LIBRARY_PATH="/app/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
           - exec /app/bin/XecretsEz-bin "$@"
       - type: archive
-        url: https://www.axantum.com/build/linux/XecretsEz-Linux-x64-2.3.1872.tar.gz
-        sha256: d3b96c7630fd8b65d61ef816d00802fbe3bc721c82e1227fbba64d2eb0c02a40
+        url: https://www.axantum.com/build/linux/XecretsEz-Linux-x64-2.3.1923.tar.gz
+        sha256: 25405d274b740a3da285eef02c398a722e462a2d1f5c062bc6590c761956e6ea
         strip-components: 1
         x-checker-data:
           type: html
@@ -80,8 +80,8 @@ modules:
         only-arches:
           - x86_64
       - type: archive
-        url: https://www.axantum.com/build/linux/XecretsEz-Linux-arm64-2.3.1872.tar.gz
-        sha256: 8a26629db5cf4a160b566f05a900df7127cd20c17685744325007ae8f56bb35a
+        url: https://www.axantum.com/build/linux/XecretsEz-Linux-arm64-2.3.1923.tar.gz
+        sha256: 851e1dab82b964909ddea915c28c210a36a8e96bafe6874be0ac576f2ae32a4b
         strip-components: 1
         x-checker-data:
           type: html
